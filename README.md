@@ -55,8 +55,8 @@ All project files, including the raw CSVs, complete MySQL script, Power BI file 
 ## Key Business Findings
 
 * **One Flagship Bear Carries 62.47% of Sales:** *The Original Mr. Fuzzy* generated **$1,211,057.74** across **24,226 orders**, outselling the other three bears combined (*The Forever Love Bear* at **$347,702.04**, *The Birthday Sugar Panda* at **$229,260.15**, and *The Hudson River Mini bear* at **$150,489.82**).
-* **Volume vs. Revenue Trade-Off:** *The Hudson River Mini bear* (~$29.99) outsold *The Birthday Sugar Panda* (~$45.99) in unit volume (**5,018 vs. 4,985**), despite generating less total revenue due to its lower entry price.
-* **Refund Outlier on Sugar Panda:** While overall store returns are low (`4.32%`), *The Birthday Sugar Panda* has a **6.04% refund rate** (`301` returns)—nearly **5x higher** than *The Hudson River Mini bear* (`1.28%`).
+* **Volume vs. Revenue Trade-Off:** *The Hudson River Mini bear* (~~$29.99) outsold *The Birthday Sugar Panda* (~~$45.99) in unit volume (**5,018 vs. 4,985**), despite generating less total revenue due to its lower entry price.
+* **Refund Outlier on Sugar Panda:** While overall store returns are low (`4.32%`), *The Birthday Sugar Panda* has a **6.04% refund rate** (`301` returns), nearly **5x higher** than *The Hudson River Mini bear* (`1.28%`).
 * **Heavy Google Search & Desktop Reliance:** Among the `389,543` sessions with tracked UTM tags, `gsearch` drives **81.13%** (`316,035` visits) compared to `bsearch` (**16.13%**) and `socialbook` (**2.74%**). By device, **desktop** leads at **69.16%** (`327,027` visits), while **mobile** represents **30.84%** (`145,844` visits).
 * **Seasonal Peaks vs. Spring Slowdown:** Revenue exceeds **$200K/month** from **November through February** (peaking in February at **~$228K**), but drops below **$130K/month** from **April through July** (troughing in May at **~$118K**).
 
