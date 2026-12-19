@@ -11,7 +11,7 @@ An end-to-end business intelligence and SQL analysis of **Maven Fuzzy Factory**,
 
 All project files, including the raw CSVs, complete MySQL script, Power BI file (`.pbix`), and formal PDF Analytical Report—are hosted in Google Drive:
 
-* **Full Project Files (SQL Script, '.pbix', and PDF Report):** [Open Google Drive Folder](https://drive.google.com/drive/folders/1OqWlI8-ZPf0vIkQTIT9auocmj0RkF72N)
+* **Full Project Files (SQL Script, '.pbix', and PDF Report):** [Open Google Drive Folder](https://drive.google.com/drive/folders/1fyRsyv-nH31dr614MJUz-YudXmiS2WH9?usp=drive_link)
 * **Case Study Article — Part 1 (Untangling 15 Million Rows of Toy Store Data):** [Read on Substack](https://ilyasbalogun.substack.com/p/untangling-15-million-rows-of-toy?utm_source=share&utm_medium=android&r=6lp9v6)
 * **Case Study Article — Part 2 (One Product Bear Carries 62% of this Store):** *[Read on Substack](https://ilyasbalogun.substack.com/p/one-product-bear-carries-62-of-this?r=6lp9v6&utm_campaign=post-expanded-share&utm_medium=web)*
 
